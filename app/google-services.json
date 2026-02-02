@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "192510434282",
+    "project_id": "travel-budyy",
+    "storage_bucket": "travel-budyy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192510434282:android:560123e93e6458985ff093",
+        "android_client_info": {
+          "package_name": "com.azhar.travelbudy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuxad_7Z3E4dDfYKHRnAlMPIx4BkTHg48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
